@@ -2,7 +2,7 @@ const { Op } = require('sequelize');
 const { User, Profile, Resume, Application, Job } = require('./models');
 
 async function cleanup() {
-  const keepEmails = ['bhavesh1553.be23@chitkara.edu.in', 'bhavesh.sabharwal.1@gmail.com', 'interviewer@gmail.com'];
+  const keepEmails = ['aryan0219.be23@chitkara.edu.in', 'bhavesh.sabharwal.1@gmail.com', 'interviewer@gmail.com'];
 
   try {
     // Find users to delete

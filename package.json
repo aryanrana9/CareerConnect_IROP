@@ -10,17 +10,28 @@
     "start:frontend": "vite",
     "start:backend": "npm start --prefix server",
     "build": "vite build",
-    "postinstall": "npm --prefix server install",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.2",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
     "framer-motion": "^12.38.0",
+    "jsonwebtoken": "^9.0.3",
     "lucide-react": "^1.8.0",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.7",
+    "pdf-parse": "^2.4.5",
+    "pg": "^8.20.0",
+    "pg-hstore": "^2.3.4",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "react-router-dom": "^7.14.1"
+    "react-router-dom": "^7.14.1",
+    "redis": "^5.12.1",
+    "sequelize": "^6.37.8"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
